@@ -8,3 +8,4 @@ Open `index.html` in a browser. No build step or package installation is require
 
 The feature tour uses the screenshots in `screens/`, and the video tour is
 provided as `minor-tour.mp4`.
+# MINOR
